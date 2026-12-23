@@ -1,1 +1,1 @@
-# quant-basics
+# quant-basics 퀀트 공부 기록. 샤프 비율이랑 백테스트를 파이썬으로 연습
